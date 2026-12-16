@@ -12,10 +12,6 @@ Choose a collection by platform:
 
 [View the complete ML project catalogue](Machine-Learning/).
 
-## Data quality
-
-[Synthetic Insurance Claims Data Quality Audit](Data-Quality/Synthetic-Claims-Audit/) — reproducible checks, a row-level review queue and safe normalization on simulated motor claims.
-
 ## About and credentials
 
 [Background, education and Python course completion](About/) · [Python course certificate](About/credentials/XED-Python-Course-Completion-Certificate.png)
